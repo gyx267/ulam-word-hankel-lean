@@ -2,8 +2,8 @@
 
 This repository contains two independently rebuilt Lean 4.19.0 formalizations:
 
-1. **[Single-one Hankel submatrices](#single-one-hankel-submatrices).** Every square block indexed by (0 \le a,b < 2^k) for words `0^a 1 0^b) has trivial kernel over the integers. Reproduce with `bash check.sh`.
-2. **[Eventual coverage modulo 48](mod48/README_Mod48.md).** For every length (n\ge114) and residue (0\le r<48), there exists a length-(n) binary Ulam word whose binary value is congruent to (r\pmod{48}). Reproduce with `(cd mod48 && bash replay_mod48.sh)`. The proof guarantees existence in each residue class; it does not give their frequencies or establish equidistribution. The cutoff is not claimed to be optimal.
+1. **[Single-one Hankel submatrices](#single-one-hankel-submatrices).** For each width `k`, the integer matrix indexed by `0 <= a,b < 2^k` has trivial kernel. Its entries test whether `0^a 1 0^b` is Ulam. Reproduce with `bash check.sh`.
+2. **[Eventual coverage modulo 48](mod48/README_Mod48.md).** For every length `n >= 114` and residue `0 <= r < 48`, some length-`n` binary Ulam word has binary value congruent to `r` modulo 48. Reproduce with `(cd mod48 && bash replay_mod48.sh)`. This proves existence in each residue class, not asymptotic equidistribution. The cutoff is not claimed to be optimal.
 
 ## Single-one Hankel submatrices
 

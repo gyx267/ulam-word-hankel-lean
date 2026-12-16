@@ -1,11 +1,13 @@
 # Binary Ulam words: Lean 4 proofs
 
-This repository contains three independently rebuilt Lean 4.19.0 formalizations:
+This repository contains four independently rebuilt Lean 4.19.0 formalizations:
 
 1. **[Single-one Hankel submatrices](#single-one-hankel-submatrices).** For each width `k`, the integer matrix indexed by `0 <= a,b < 2^k` has trivial kernel. Its entries test whether `0^a 1 0^b` is Ulam. Reproduce with `bash check.sh`.
 2. **[Eventual coverage modulo 48](mod48/README_Mod48.md).** For every length `n >= 114` and residue `0 <= r < 48`, some length-`n` binary Ulam word has binary value congruent to `r` modulo 48. Reproduce with `(cd mod48 && bash replay_mod48.sh)`. This proves existence in each residue class, not asymptotic equidistribution. The cutoff is not claimed to be optimal.
 
 3. **[Exponential counting lower bound](growth/README.md).** For every length `n >= 149`, the number of distinct binary Ulam words is at least `1.142^(n - 149)`. Reproduce with `(cd growth && bash replay.sh)`. This is a uniform lower bound across lengths, not an asymptotic density estimate.
+
+4. **[Counting within each residue modulo 48](mod48-multiplicity/README.md).** For every length `n >= 114` and residue `0 <= r < 48`, there are at least `2^floor((n - 114)/44)` distinct Ulam words of that length and residue. Reproduce with `(cd mod48-multiplicity && bash replay_multiplicity.sh)`. This is a lower bound in each class, not a limiting relative frequency.
 
 ## Single-one Hankel submatrices
 

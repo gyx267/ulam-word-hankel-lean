@@ -1,4 +1,11 @@
-# Binary Ulam words: nonsingular single-one Hankel submatrices
+# Binary Ulam words: Lean 4 proofs
+
+This repository contains two independently rebuilt Lean 4.19.0 formalizations:
+
+1. **[Single-one Hankel submatrices](#single-one-hankel-submatrices).** Every square block indexed by (0 \le a,b < 2^k) for words `0^a 1 0^b) has trivial kernel over the integers. Reproduce with `bash check.sh`.
+2. **[Eventual coverage modulo 48](mod48/README_Mod48.md).** For every length (n\ge114) and residue (0\le r<48), there exists a length-(n) binary Ulam word whose binary value is congruent to (r\pmod{48}). Reproduce with `(cd mod48 && bash replay_mod48.sh)`. The proof guarantees existence in each residue class; it does not give their frequencies or establish equidistribution. The cutoff is not claimed to be optimal.
+
+## Single-one Hankel submatrices
 
 **Theorem.** Fix k ≥ 0. Form the square matrix indexed by integers
 0 ≤ a,b < 2^k whose (a,b) entry is 1 if the binary word 0^a 1 0^b is Ulam,

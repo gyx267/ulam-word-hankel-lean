@@ -1,9 +1,11 @@
 # Binary Ulam words: Lean 4 proofs
 
-This repository contains two independently rebuilt Lean 4.19.0 formalizations:
+This repository contains three independently rebuilt Lean 4.19.0 formalizations:
 
 1. **[Single-one Hankel submatrices](#single-one-hankel-submatrices).** For each width `k`, the integer matrix indexed by `0 <= a,b < 2^k` has trivial kernel. Its entries test whether `0^a 1 0^b` is Ulam. Reproduce with `bash check.sh`.
 2. **[Eventual coverage modulo 48](mod48/README_Mod48.md).** For every length `n >= 114` and residue `0 <= r < 48`, some length-`n` binary Ulam word has binary value congruent to `r` modulo 48. Reproduce with `(cd mod48 && bash replay_mod48.sh)`. This proves existence in each residue class, not asymptotic equidistribution. The cutoff is not claimed to be optimal.
+
+3. **[Exponential counting lower bound](growth/README.md).** For every length `n >= 149`, the number of distinct binary Ulam words is at least `1.142^(n - 149)`. Reproduce with `(cd growth && bash replay.sh)`. This is a uniform lower bound across lengths, not an asymptotic density estimate.
 
 ## Single-one Hankel submatrices
 
@@ -31,7 +33,7 @@ consequences are given mathematically here, not advertised as Lean theorems.
 
 Install the official Lean 4.19.0 distribution or use elan with the pinned
 `lean-toolchain`. Run `bash check.sh` (or set `LEAN_BIN` to the compiler
-path). The script builds all files with warnings treated as errors and
+path). The root script builds the Hankel formalization with warnings treated as errors and
 prints the axiom dependencies of the main lemmas. No Mathlib dependency.
 No `sorry` or custom axioms are used. The theorem and index lemmas use only
 standard Lean foundations as listed by the verifier.

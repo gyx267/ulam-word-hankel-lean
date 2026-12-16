@@ -1,0 +1,48 @@
+# Binary Ulam words: nonsingular single-one Hankel submatrices
+
+**Theorem.** Fix k ≥ 0. Form the square matrix indexed by integers
+0 ≤ a,b < 2^k whose (a,b) entry is 1 if the binary word 0^a 1 0^b is Ulam,
+and 0 otherwise. Its action on integer vectors has trivial kernel.
+
+Here Ulam means that the two singleton words are accepted and every other
+word is accepted exactly when it has one cut into two distinct, nonempty,
+already accepted words. Lean proves the single-one criterion from this
+literal recursive definition, not as an axiom: the entry equals 1 precisely
+when a and b have no common set bit. Processing the lowest bits gives the
+block form [[H,H],[H,0]] from the smaller-width matrix H. The two block
+rows determine both halves of the input.
+
+The theorem checked in Lean is the integer-vector assertion, with explicit
+finite indexing. Over the rationals any nonzero kernel vector could be
+scaled by a common denominator to give a nonzero integer vector, so these
+square matrices also have rational rank 2^k. They occur as submatrices of
+the word-membership Hankel matrix, with prefix 0^a 1 and suffix 0^b.
+Consequently its rational rank is infinite. These last linear-algebra
+consequences are given mathematically here, not advertised as Lean theorems.
+
+## Reproduce
+
+Install the official Lean 4.19.0 distribution or use elan with the pinned
+`lean-toolchain`. Run `bash check.sh` (or set `LEAN_BIN` to the compiler
+path). The script builds all files with warnings treated as errors and
+prints the axiom dependencies of the main lemmas. No Mathlib dependency.
+No `sorry` or custom axioms are used. The theorem and index lemmas use only
+standard Lean foundations as listed by the verifier.
+
+- `Growth.lean`: standalone excerpt of the recursive definition, equation,
+  and valid-cut lemma independently written by the Ulam Growth subagent.
+  Includes no copied third-party formal proof.
+- `Digits.lean`: no-common-bit characterization of two-dimensional
+  Pascal XOR recurrences with constant boundary values.
+- `Hankel.lean`: explicit block argument for the integer trivial kernel.
+- `SingleOne.lean`: literal Ulam criterion, index bijection, and literal
+  Hankel trivial-kernel theorem.
+
+## Background and limits
+
+The single-one criterion is known: Bade, Cui, Labelle, and Li,
+*Ulam Sets in New Settings*, https://arxiv.org/abs/2008.02762; see also
+Mandelshtam, *On Fractal Patterns in Ulam Words*, Proposition 2.3,
+https://doi.org/10.1016/j.aam.2025.102954. Priority of the rank corollary
+has not been established. This package does not solve any general density,
+consecutive-gap, or modular-equidistribution conjecture for Ulam words.

@@ -15,6 +15,11 @@ are pinned to commit `da96e7edfd99cea3d51200440294e48b0acd8f2d`.
 - SHA-256 of the independent new-module check log:
   `73d70a98ddd7c1c32c1a26f05f18f98f515b3544ab303f9d3b9bb21c442690be`.
 
+- A separate end-to-end independent run then rebuilt the same 67 historical
+  and 19 new modules sequentially from source in one fresh directory, with
+  exit status 0. SHA-256 of that full replay log:
+  `0a89c4d270208f939722f8a0f693bdf2abc10f0d4e480283856f3b89d039c301`.
+
 This is an independent AI-assisted replay, not human peer review, and it
 does not imply equidistribution of the whole Ulam language. To reproduce,
 run `bash growth-mod3-balanced/replay_balanced.sh growth` with the pinned

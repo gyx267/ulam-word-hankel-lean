@@ -1,6 +1,6 @@
 # Binary Ulam words: Lean 4 proofs
 
-This repository contains six Lean 4.19.0 formalizations:
+This repository contains seven Lean 4.19.0 formalizations:
 
 1. **[Single-one Hankel submatrices](#single-one-hankel-submatrices).** For each width `k`, the integer matrix indexed by `0 <= a,b < 2^k` has trivial kernel. Its entries test whether `0^a 1 0^b` is Ulam. Reproduce with `bash check.sh`.
 2. **[Eventual coverage modulo 48](mod48/README_Mod48.md).** For every length `n >= 114` and residue `0 <= r < 48`, some length-`n` binary Ulam word has binary value congruent to `r` modulo 48. Reproduce with `(cd mod48 && bash replay_mod48.sh)`. This proves existence in each residue class, not asymptotic equidistribution. The cutoff is not claimed to be optimal.
@@ -12,6 +12,8 @@ This repository contains six Lean 4.19.0 formalizations:
 5. **[The first two numerical gaps](initial-gaps/README.md).** For every length `n >= 6`, the first two gaps are `(1,2), (2,3), (1,3), (2,1)` according as `n % 4` is 0, 1, 2, or 3. Reproduce with `(cd initial-gaps && bash check.sh)`. This is a formalized corollary of known sparse-word membership criteria, not a claim about the distribution of all gaps.
 
 6. **[Balanced exponential subfamily modulo 3](growth-mod3-balanced/README-Balanced.md).** For every length n ≥ 153 there are three pairwise disjoint lists of equal size N, one in each residue class modulo 3, such that N ≥ 1.142^(n−153). This gives a lower bound in each whole residue class, not equidistribution of the whole Ulam language. Reproduce with bash growth-mod3-balanced/replay_balanced.sh growth.
+
+7. **[Exact counts for words with two ones](two-one-counts/OVERVIEW.md).** An integer recurrence counts all Ulam words of each length with exactly two ones; formalized dyadic closed forms follow. This is a sparse-layer count, not a full-language density or equidistribution result.
 
 ## Single-one Hankel submatrices
 

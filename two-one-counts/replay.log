@@ -1,0 +1,74 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Rebuilding Growth
+Rebuilding Digits
+'UlamStructure.noCarry_pascal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamStructure.criterion_of_pascal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding Hankel
+'UlamStructure.transform_injective' depends on axioms: [propext, Quot.sound]
+'UlamStructure.transform_eq_matrix' depends on axioms: [propext, Quot.sound]
+'UlamStructure.disjointness_matrix_trivial_kernel' depends on axioms: [propext, Quot.sound]
+Rebuilding SingleOne
+'UlamStructure.literal_single_one_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamStructure.literal_hankel_trivial_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamStructure.bitsNat_surjective' depends on axioms: [propext, Quot.sound]
+'UlamStructure.bitsNat_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding SparseDigitAbstract
+'SparseMod3Abstract.digit_even' depends on axioms: [propext, Quot.sound]
+'SparseMod3Abstract.digit_odd' depends on axioms: [propext, Quot.sound]
+'SparseMod3Abstract.previous_step' depends on axioms: [propext, Quot.sound]
+'SparseMod3Abstract.P_closed_quadratic' depends on axioms: [propext, Quot.sound]
+Rebuilding SparseDigitDyadic
+'SparseMod3Abstract.band_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMod3Abstract.cumulative_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding SparseDigitEndpoints
+'SparseMod3Abstract.exact_cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMod3Abstract.exact_at_dyadic' depends on axioms: [propext, Quot.sound]
+'SparseMod3Abstract.exact_before_dyadic' depends on axioms: [propext, Quot.sound]
+Rebuilding LiteralTwoOne
+'UlamTwoLiteral.literal_valid_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.literal_two_one_raw_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.raw_eq_submask_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding LiteralEnumeration
+'UlamTwoLiteral.literal_weight2_ulam_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding RawHalving
+'UlamTwoLiteral.raw_halve_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.raw_halve_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.rawPrev_halve_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.rawPrev_halve_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding RawPartition
+'UlamTwoLiteral.event_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.event_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding RawAggregate
+'UlamTwoLiteral.rawState_eq_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.R_eq_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding SameCutCarry
+'UlamTwoLiteral.raw_identical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.identical_even_single_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding RawNeighbor
+'UlamTwoLiteral.corrected_zero_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.corrected_one_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding EvenBaseline
+'UlamTwoLiteral.even_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.allones_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding ExceptionalDiagonals
+'UlamTwoLiteral.gap_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.even_outer_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding OddGapPairs
+'UlamTwoLiteral.even_gap_odd_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.odd_gap_extra_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.gotExtra_not_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding LiteralOddCount
+'UlamTwoLiteral.literalCount_concrete' depends on axioms: [propext, Quot.sound]
+'UlamTwoLiteral.odd_literal_count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding LiteralEvenExtras
+'UlamTwoLiteral.even_outer_count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding OneZeroCounts
+'UlamTwoLiteral.disjoint_split_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.one_zero_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.extraCount_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding CompletedLiteralBridge
+'UlamTwoLiteral.literal_eq_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.exact_literal_cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.exact_literal_at_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamTwoLiteral.exact_literal_before_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: literal two-one Ulam counts and closed forms; clean replay, 21 modules

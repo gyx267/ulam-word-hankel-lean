@@ -1,0 +1,29 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+OddSwitchConstants.lean: OK
+OddSwitchArithmetic.lean: OK
+OddSwitchWords.lean: OK
+OddUlamAssembly.lean: OK
+OddUlamCertificate.lean: OK
+OddUlamFinal.lean: OK
+README-Odd.md: OK
+replay-odd.sh: OK
+Rebuilding OddSwitchConstants
+'OddUlamCandidate.exact_constants' depends on axioms: [propext]
+Rebuilding OddSwitchArithmetic
+'OddUlamCandidate.choices' depends on axioms: [propext, Quot.sound]
+'OddUlamCandidate.neutral_lengths' depends on axioms: [propext]
+'OddUlamCandidate.pow_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding OddSwitchWords
+'OddUlamCandidate.realizeSwitch' depends on axioms: [propext, Quot.sound]
+'OddUlamCandidate.boolConstants' does not depend on any axioms
+'OddUlamCandidate.groupEffect' depends on axioms: [propext, Quot.sound]
+'OddUlamCandidate.inverseTail' depends on axioms: [propext, Quot.sound]
+'OddUlamCandidate.tailCancel' depends on axioms: [propext, Quot.sound]
+'OddUlamCandidate.reachThroughTail' depends on axioms: [propext, Quot.sound]
+Rebuilding OddUlamAssembly
+'UlamGrowth.Odd.balanced_of_odd_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding OddUlamCertificate
+'UlamGrowth.Odd.closedFacts' depends on axioms: [propext, Quot.sound]
+Rebuilding OddUlamFinal
+'UlamGrowth.Odd.balanced_growth_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS

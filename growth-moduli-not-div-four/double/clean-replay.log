@@ -1,0 +1,10 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Compile OddDoubleCore
+'UlamGrowth.OddDouble.balanced_of_double_odd_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compile OddDoubleEndpoints
+'UlamGrowth.OddDouble.double_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamGrowth.OddDouble.not_divisible_by_four_of_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compile OddDoubleFinal
+'UlamGrowth.OddDouble.balanced_growth_not_divisible_by_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamGrowth.OddDouble.balanced_growth_double_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS

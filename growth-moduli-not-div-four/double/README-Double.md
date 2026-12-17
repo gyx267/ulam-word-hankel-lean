@@ -1,0 +1,7 @@
+# Balanced exponential Ulam subfamilies modulo twice any odd integer
+
+AI-authored Lean extension. For every positive modulus m not divisible by four, let q be its odd part. The theorem `UlamGrowth.OddDouble.balanced_growth_not_divisible_by_four` establishes an offset L ≤ 155 + 140 q(q−1). For every n ≥ L it gives m disjoint, individually duplicate-free lists of accepted length-n binary Ulam words, one list for each ordinary numerical residue, each with the same size N ≥ (1.142)^(n−L). The list size lower-bounds the corresponding full residue class. The endpoint also includes modulus 1; it gives no distribution limit for the whole language.
+
+The new joint residue step retains the actual suffix color modulo 6, not just modulo 3. Both safe switching blocks preserve the root's mod-6 value, and concatenation and repetition preserve that invariant. The same terminal word therefore hits its target modulo q and its target modulo 2. Since q is odd, an elementary Lean lemma then gives the specified residue modulo 2q. This is not an argument from separate residue marginals.
+
+After rebuilding the existing growth, balanced-mod6, and all-odd modules, run `bash replay-double.sh GROWTH_OBJ MOD6_OBJ ODD_OBJ` with Lean 4.19.0 (6caaee842e94) on PATH. Files contain only Std-based Lean source; no object files belong in the release. `clean-replay.log` is the author replay of the three new modules from a fresh output directory based on the audited growth and mod-6 objects plus the author's newly compiled all-odd objects. Independent replay of the new modules is separate.

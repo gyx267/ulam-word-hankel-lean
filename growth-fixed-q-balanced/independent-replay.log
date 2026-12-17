@@ -1,0 +1,31 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+FixedQSwitch.lean: OK
+FixedQCertificates.lean: OK
+FixedQCore.lean: OK
+FixedQFinal.lean: OK
+README-FixedQ.md: OK
+replay.sh: OK
+replay.log: OK
+Rebuilding FixedQSwitch
+'UlamGrowth.FixedQ.lengths' does not depend on any axioms
+'UlamGrowth.FixedQ.q5' does not depend on any axioms
+'UlamGrowth.FixedQ.q7' does not depend on any axioms
+'UlamGrowth.FixedQ.q9' does not depend on any axioms
+Rebuilding FixedQCertificates
+/bin/bash: line 15:   262 Killed                  "$lean" --tstack=65536 --root="$f" -DwarningAsError=true -o "$f/obj/$mod.olean" "$f/$mod.lean"
+Independent continuation: replaying last three modules after concurrent process was killed
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+FixedQSwitch.lean: OK
+FixedQCertificates.lean: OK
+FixedQCore.lean: OK
+FixedQFinal.lean: OK
+README-FixedQ.md: OK
+replay.sh: OK
+replay.log: OK
+Rebuilding FixedQCertificates
+Rebuilding FixedQCore
+Rebuilding FixedQFinal
+'UlamGrowth.FixedQ.balanced_growth_mod5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamGrowth.FixedQ.balanced_growth_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamGrowth.FixedQ.balanced_growth_mod9' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: independent mod 5/7/9 replay, 4 new modules

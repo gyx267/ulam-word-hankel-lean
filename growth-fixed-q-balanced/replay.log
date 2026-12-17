@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Compile FixedQSwitch
+'UlamGrowth.FixedQ.lengths' does not depend on any axioms
+'UlamGrowth.FixedQ.q5' does not depend on any axioms
+'UlamGrowth.FixedQ.q7' does not depend on any axioms
+'UlamGrowth.FixedQ.q9' does not depend on any axioms
+Compile FixedQCertificates
+Compile FixedQCore
+Compile FixedQFinal
+'UlamGrowth.FixedQ.balanced_growth_mod5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamGrowth.FixedQ.balanced_growth_mod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamGrowth.FixedQ.balanced_growth_mod9' depends on axioms: [propext, Classical.choice, Quot.sound]

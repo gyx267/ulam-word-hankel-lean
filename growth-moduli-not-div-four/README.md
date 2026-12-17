@@ -18,6 +18,16 @@ For positive odd q > 1, the [odd specialization](odd/OddUlamFinal.lean) also
 has a standalone endpoint. The even case matches numerical parity and the
 residue modulo q for the **same** word. It does not combine marginal counts.
 
+## Improved linear bound
+
+The same result holds with **L ≤ 155 + 140(q−1)**, replacing the quadratic
+sufficient bound above. See [the four-module linear improvement](linear/README-Linear.md)
+and its [independent Lean replay](linear/independent-replay.log). The linear
+endpoint is `UlamGrowth.OddDoubleLinear.balanced_growth_not_dvd_four_linear`;
+the bound is not claimed optimal. The growth, mod-6, odd, and twice-odd
+dependencies are unchanged. Add `--linear` to the replay command below to build
+the four supplemental files as well.
+
 Reproduce from the repository root with the pinned Lean 4.19.0 toolchain:
 
 ```sh

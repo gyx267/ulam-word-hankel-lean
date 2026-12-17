@@ -17,7 +17,7 @@ This repository contains eleven Lean 4.19.0 formalizations:
 
 8. **[Balanced exponential subfamilies modulo 6](growth-mod6-balanced/OVERVIEW.md).** For each length n ≥ 155, choose six equally large, pairwise disjoint lists of distinct Ulam words, one in each numeric residue modulo 6, with at least 1.142^(n−155) words in each. This is a joint residue result, not a limiting frequency of the whole language.
 
-9. **[Balanced exponential subfamilies at all moduli not divisible by 4](growth-moduli-not-div-four/README.md).** For each positive such modulus, every sufficiently large length has equally large lists of distinct Ulam words, one per numerical residue, each growing at least as fast as 1.142^(n−L) for an explicit sufficient length offset. This generalizes a subfamily construction, not limiting frequencies of all words.
+9. **[Balanced exponential subfamilies at all moduli not divisible by 4](growth-moduli-not-div-four/README.md).** For each positive such modulus, every sufficiently large length has equally large lists of distinct Ulam words, one per numerical residue, each growing at least as fast as 1.142^(n−L) for a sufficient length offset linear in the odd part of the modulus. This generalizes a subfamily construction, not limiting frequencies of all words.
 
 10. **[Smaller explicit offsets for moduli 5, 7 and 9](growth-fixed-q-balanced/OVERVIEW.md).** The sufficient offsets in these three cases are 539, 731, and 347, respectively.
 

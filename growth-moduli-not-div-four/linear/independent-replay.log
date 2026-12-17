@@ -1,0 +1,24 @@
+Frozen author archive SHA-256:
+8d3d08268892720e8a8311714a1bb5eb6c8b0c4e9686c430dd35a68582de5b65  Ulam-Linear-Offset-Not-Divisible-By-Four-Author.zip
+LinearSubset.lean: OK
+LinearSwitch.lean: OK
+OddDoubleLinearCore.lean: OK
+OddDoubleLinearFinal.lean: OK
+README-Linear.md: OK
+replay-double-linear.sh: OK
+DoubleLinearCleanReplay.log: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Compiling LinearSubset
+'OddUlamCandidate.Linear.all_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling LinearSwitch
+'OddUlamCandidate.Linear.linear_through_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling OddDoubleLinearCore
+'UlamGrowth.OddDoubleLinear.balanced_of_double_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling OddDoubleLinearFinal
+'UlamGrowth.OddDoubleLinear.balanced_growth_double_odd_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UlamGrowth.OddDoubleLinear.balanced_growth_not_dvd_four_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: all four new modules

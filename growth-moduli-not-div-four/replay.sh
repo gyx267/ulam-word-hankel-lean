@@ -2,6 +2,11 @@
 set -euo pipefail
 here="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 root="$(dirname -- "$here")"
+case "${1:-}:$#" in
+  :0) linear=0 ;;
+  --linear:1) linear=1 ;;
+  *) echo "Usage: $0 [--linear]" >&2; exit 2 ;;
+esac
 base="$root/growth"
 mod6="$root/growth-mod6-balanced"
 lean="$(command -v "${LEAN_BIN:-lean}")"
@@ -31,4 +36,12 @@ export LEAN_PATH="$out/double:$LEAN_PATH"
 for mod in OddDoubleCore OddDoubleEndpoints OddDoubleFinal; do
   check "$here/double" "$out/double" "$mod"
 done
+if [[ "$linear" == 1 ]]; then
+  (cd "$here/linear"; sha256sum -c DoubleLinearSources.sha256)
+  mkdir "$out/linear"
+  export LEAN_PATH="$out/linear:$LEAN_PATH"
+  for mod in LinearSubset LinearSwitch OddDoubleLinearCore OddDoubleLinearFinal; do
+    check "$here/linear" "$out/linear" "$mod"
+  done
+fi
 echo 'PASS: moduli not divisible by 4'

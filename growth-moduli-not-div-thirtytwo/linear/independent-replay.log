@@ -1,0 +1,31 @@
+LinearSubset.lean: OK
+LinearSwitch.lean: OK
+OddHexLinearCore.lean: OK
+OddHexLinearEndpoints.lean: OK
+OddHexLinearFinal.lean: OK
+README-HexLinearCandidate.md: OK
+replay-hex-linear.sh: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Rebuilding LinearSubset
+'OddUlamCandidate.Linear.all_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding LinearSwitch
+'OddUlamCandidate.Linear.linear_through_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding OddHexLinearCore
+'UlamGrowth.OddHexLinear.balanced_of_hex_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rebuilding OddHexLinearEndpoints
+'UlamGrowth.OddHexLinear.not_dvd_thirtytwo_linear_of_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS phase 1: linear arithmetic and symbolic extension; final depends on Hex finite phases
+LinearSubset.lean: OK
+LinearSwitch.lean: OK
+OddHexLinearCore.lean: OK
+OddHexLinearEndpoints.lean: OK
+OddHexLinearFinal.lean: OK
+README-HexLinearCandidate.md: OK
+replay-hex-linear.sh: OK
+Rebuilding OddHexLinearFinal
+'UlamGrowth.OddHexLinear.balanced_growth_not_dvd_thirtytwo_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: unconditional linear endpoint; 5 extension modules independently rebuilt

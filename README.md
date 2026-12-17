@@ -1,6 +1,6 @@
 # Binary Ulam words: Lean 4 proofs
 
-This repository contains eleven Lean 4.19.0 formalizations:
+This repository contains twelve Lean 4.19.0 formalizations:
 
 1. **[Single-one Hankel submatrices](#single-one-hankel-submatrices).** For each width `k`, the integer matrix indexed by `0 <= a,b < 2^k` has trivial kernel. Its entries test whether `0^a 1 0^b` is Ulam. Reproduce with `bash check.sh`.
 2. **[Eventual coverage modulo 48](mod48/README_Mod48.md).** For every length `n >= 114` and residue `0 <= r < 48`, some length-`n` binary Ulam word has binary value congruent to `r` modulo 48. Reproduce with `(cd mod48 && bash replay_mod48.sh)`. This proves existence in each residue class, not asymptotic equidistribution. The cutoff is not claimed to be optimal.
@@ -22,6 +22,8 @@ This repository contains eleven Lean 4.19.0 formalizations:
 10. **[Smaller explicit offsets for moduli 5, 7 and 9](growth-fixed-q-balanced/OVERVIEW.md).** The sufficient offsets in these three cases are 539, 731, and 347, respectively.
 
 11. **[Exact mod-3 counts in the sparse Ulam layer](sparse-mod3/OVERVIEW.md).** The residue counts are computed exactly for words with one or two copies of the rarer digit; their center fraction is at most 4/n. This says nothing about the limiting distribution of all Ulam words.
+
+12. **[Balanced exponential subfamilies at all moduli not divisible by 32](growth-moduli-not-div-thirtytwo/README.md).** This covers moduli with up to four factors of 2, with a sufficient length offset linear in the odd part. It does not assert that the entire language is equidistributed.
 
 ## Single-one Hankel submatrices
 

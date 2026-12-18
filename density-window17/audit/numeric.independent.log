@@ -1,0 +1,8 @@
+Fri Dec 18 04:01:20 UTC 2026
+65536 exact 9+8/zeta capacities; sum=556916; per-lane inequalities=0
+ 7:1472 8:35678 9:24062 10:3400 11:624 12:198 13:62 14:24 15:10 16:4 17:2
+
+real	0m0.161s
+user	0m0.161s
+sys	0m0.001s
+Fri Dec 18 04:01:21 UTC 2026

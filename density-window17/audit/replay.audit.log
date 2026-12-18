@@ -1,0 +1,117 @@
+Fri Dec 18 03:54:20 UTC 2026
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking Growth
+Checking Window
+'UlamWindowLean.marks_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamWindowLean.literal_capacity_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamWindowLean.three_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamWindowLean.literal_shared_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamWindowLean.count_eq_actual' depends on axioms: [propext, Quot.sound]
+'UlamWindowLean.enum_nodup' depends on axioms: [propext, Quot.sound]
+'UlamWindowLean.enum_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PackedUnique
+'PackedUnique.masks_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackedUnique.one_lane' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PackedText
+'PackedText.text_oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LaneArcs
+'LaneArcs.arc_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BigEndian16
+'Arcs16.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ArcData16
+Checking ArcLayer00
+Checking ArcLayer01
+Checking ArcLayer02
+Checking ArcLayer03
+Checking ArcLayer04
+Checking ArcLayer05
+Checking ArcLayer06
+Checking ArcLayer07
+Checking ArcLayer08
+Checking ArcLayer09
+Checking ArcLayer10
+Checking ArcLayer11
+Checking ArcLayer12
+Checking ArcLayer13
+Checking ArcLayer14
+Checking ArcLayer15
+Checking ArcLayer16
+Checking FinalArcs16
+'Arcs16.arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Capacity
+'UlamWindowCap.search_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamWindowCap.objective_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamWindowCap.executable_one_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamWindowCap.fits_sound' depends on axioms: [propext, Quot.sound]
+'UlamWindowCap.cell_degrees_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamWindowCap.rectangle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamWindowCap.expected_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamWindowCap.numeric_rectangle_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamWindowCap.numeric_17_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamWindowCap.mass_certified' depends on axioms: [propext, Quot.sound]
+Checking PackedCap
+'UlamPackedCap.verify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamPackedCap.window_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CapMass
+Checking LevelsData
+Checking CountLevel1
+Checking CountLevel2
+Checking CountLevel3
+Checking CountLevel4
+Checking CountLevel5
+Checking CountLevel6
+Checking CountLevel7
+Checking CountLevel8
+Checking CountLevel9
+Checking CountLevel10
+Checking CountLevel11
+Checking CountLevel12
+Checking CountLevel13
+Checking CountLevel14
+Checking CountLevel15
+Checking CountLevel16
+Checking CountLevel17
+Checking FinalLevels
+'CapFinal.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TreeMasks
+Checking TreeBlock32
+Checking TreeBlock33
+Checking TreeBlock34
+Checking TreeBlock35
+Checking TreeBlock36
+Checking TreeBlock37
+Checking TreeBlock38
+Checking TreeBlock39
+Checking TreeBlock40
+Checking TreeBlock41
+Checking TreeBlock42
+Checking TreeBlock43
+Checking TreeBlock44
+Checking TreeBlock45
+Checking TreeBlock46
+Checking TreeBlock47
+Checking TreeBlock48
+Checking TreeBlock49
+Checking TreeBlock50
+Checking TreeBlock51
+Checking TreeBlock52
+Checking TreeBlock53
+Checking TreeBlock54
+Checking TreeBlock55
+Checking TreeBlock56
+Checking TreeBlock57
+Checking TreeBlock58
+Checking TreeBlock59
+Checking TreeBlock60
+Checking TreeBlock61
+Checking TreeBlock62
+Checking TreeBlock63
+Checking TreeFull
+'CapTree.step1' depends on axioms: [propext]
+Checking FinalDensity17
+'uniform_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LongWindow
+Checking LongFinal
+'arbitrary_long_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fri Dec 18 04:01:18 UTC 2026
+SUCCESS

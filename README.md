@@ -1,6 +1,6 @@
 # Binary Ulam words: Lean 4 proofs
 
-This repository contains eighteen Lean 4.19.0 formalizations:
+This repository contains nineteen Lean 4.19.0 formalizations:
 
 1. **[Single-one Hankel submatrices](#single-one-hankel-submatrices).** For each width `k`, the integer matrix indexed by `0 <= a,b < 2^k` has trivial kernel. Its entries test whether `0^a 1 0^b` is Ulam. Reproduce with `bash check.sh`.
 2. **[Eventual coverage modulo 48](mod48/README_Mod48.md).** For every length `n >= 114` and residue `0 <= r < 48`, some length-`n` binary Ulam word has binary value congruent to `r` modulo 48. Reproduce with `(cd mod48 && bash replay_mod48.sh)`. This proves existence in each residue class, not asymptotic equidistribution. The cutoff is not claimed to be optimal.
@@ -36,6 +36,8 @@ This repository contains eighteen Lean 4.19.0 formalizations:
 17. **[Characteristic-two Jordan form of the row-reversed matrix](alternating-single-flip/CHAR2-JORDAN.md).** For `k >= 1`, reversing the rows gives a matrix explicitly similar to `2^(k-1)` two-by-two Jordan blocks, with eigenvalue 0 for odd `k` and 1 for even `k`. For `k=0` it is the identity. This Jordan statement concerns the row-reversed matrix, not the original matrix. The AI-generated proofs were independently rebuilt from twelve sources using Lean 4.19.0.
 
 18. **[Exact odd-width rational rank](alternating-single-flip/RATIONAL-RANK.md).** At odd bit width `k=2d+1`, the original alternating single-flip matrix has a linear bijection between its rational kernel and `C(k,d)` freely assignable rational coordinates. The rational rank is therefore `2^k-C(k,d)` by rank–nullity. Lean checks the explicit quotient-space parametrization rather than a call to a matrix-rank API. AI-generated proof, independently replayed from twenty source modules with Lean 4.19.0.
+
+19. **[Full-language seventeen-length average density bound](density-window17/README.md).** For every length `m≥17`, the mean of the densities of all binary Ulam words at lengths `m,…,m+16` is at most `139229/278528 ≈ 0.49987434 < 1/2`. An arbitrary-length interval bound gives the same upper Banach mean. Full AI-generated, 84-module Lean 4.19.0 proof independently rebuilt from source, with all 65,536 finite capacity values also recomputed by a different algorithm. This is not a pointwise density bound or modular equidistribution. The complete reproducible source is in the compressed archive linked in the proof folder.
 
 ## Single-one Hankel submatrices
 

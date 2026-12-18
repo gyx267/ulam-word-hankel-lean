@@ -1,6 +1,6 @@
 # Binary Ulam words: Lean 4 proofs
 
-This repository contains seventeen Lean 4.19.0 formalizations:
+This repository contains eighteen Lean 4.19.0 formalizations:
 
 1. **[Single-one Hankel submatrices](#single-one-hankel-submatrices).** For each width `k`, the integer matrix indexed by `0 <= a,b < 2^k` has trivial kernel. Its entries test whether `0^a 1 0^b` is Ulam. Reproduce with `bash check.sh`.
 2. **[Eventual coverage modulo 48](mod48/README_Mod48.md).** For every length `n >= 114` and residue `0 <= r < 48`, some length-`n` binary Ulam word has binary value congruent to `r` modulo 48. Reproduce with `(cd mod48 && bash replay_mod48.sh)`. This proves existence in each residue class, not asymptotic equidistribution. The cutoff is not claimed to be optimal.
@@ -34,6 +34,8 @@ This repository contains seventeen Lean 4.19.0 formalizations:
 16. **[Exact characteristic-two kernel](alternating-single-flip/CHAR2.md).** For odd bit width `k`, the original alternating-flip matrix over F₂ has an explicit linear kernel parametrization with `2^(k-1)` free coordinates and exactly `2^(2^(k-1))` kernel vectors. Thus its F₂ rank is `2^(k-1)` by rank–nullity; the Lean result is the explicit equivalence and cardinality.
 
 17. **[Characteristic-two Jordan form of the row-reversed matrix](alternating-single-flip/CHAR2-JORDAN.md).** For `k >= 1`, reversing the rows gives a matrix explicitly similar to `2^(k-1)` two-by-two Jordan blocks, with eigenvalue 0 for odd `k` and 1 for even `k`. For `k=0` it is the identity. This Jordan statement concerns the row-reversed matrix, not the original matrix. The AI-generated proofs were independently rebuilt from twelve sources using Lean 4.19.0.
+
+18. **[Exact odd-width rational rank](alternating-single-flip/RATIONAL-RANK.md).** At odd bit width `k=2d+1`, the original alternating single-flip matrix has a linear bijection between its rational kernel and `C(k,d)` freely assignable rational coordinates. The rational rank is therefore `2^k-C(k,d)` by rank–nullity. Lean checks the explicit quotient-space parametrization rather than a call to a matrix-rank API. AI-generated proof, independently replayed from twenty source modules with Lean 4.19.0.
 
 ## Single-one Hankel submatrices
 

@@ -137,4 +137,16 @@ sha256sum -c SHA256SUMS-CHAR2-JORDAN
 LEAN_BIN=/absolute/path/to/lean bash replay-char2-jordan.sh
 ```
 
-Author and independent replay logs are included. All named main results depend only on the three standard Lean axioms. No assertion of novelty, full-language modular equidistribution, rational rank or odd-characteristic rank is made in this extension.
+Author and independent replay logs are included. All named main results depend only on the three standard Lean axioms. No assertion of novelty, full-language modular equidistribution or odd-characteristic rank is made in this extension. Rational rank is covered separately below.
+
+
+## Exact rational rank
+
+[Odd-width rational kernel and rank](RATIONAL-RANK.md): for `k=2d+1`, the actual unreflected Ulam matrix has an explicit additive, rational-scalar-preserving bijection between its rational kernel and `C(k,d)` free rational coordinates. Thus rank–nullity gives rational rank `2^k-C(k,d)`. The integer up-operator similarity applies to the row-reversed matrix only. No Smith normal form or Jordan form of the unreflected matrix is claimed. The formal endpoint is a rational vector quotient equivalence, not a mathlib matrix-rank declaration.
+
+```sh
+sha256sum -c SHA256SUMS-RATIONAL
+LEAN_BIN=/absolute/path/to/lean bash replay-rational.sh
+```
+
+The AI-generated proof was independently rebuilt from twenty source modules with zero cached project oleans, using official Lean 4.19.0. Both replay logs are included. All main statements depend only on the three standard Lean axioms.

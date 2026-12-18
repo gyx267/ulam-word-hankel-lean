@@ -1,0 +1,50 @@
+20 sources, 0 existing project oleans
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+build Growth
+build Digits
+'UlamStructure.noCarry_pascal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamStructure.criterion_of_pascal' depends on axioms: [propext, Classical.choice, Quot.sound]
+build AltComplement
+build AltDefectCore
+'AltDefect.noCarry_of_four_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+build AltWord
+build AltEnd
+'AltDefect.alternating_single_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+build AltColumns
+'AltDefect.Columns.eventual_period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AltDefect.Columns.literal_period_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+build AltMatrix
+'AltDefect.Matrix.rev_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AltDefect.Matrix.even_integral_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AltDefect.Matrix.odd_kernel_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+build AltCharTwo
+build AltCharTwoKernel
+'AltDefect.CharTwo.odd_literal_kernel_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+build AltCharTwoCount
+'AltDefect.CharTwo.odd_kernel_exact_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+build AltCharTwoJordan
+'AltDefect.CharTwo.even_reflected_jordan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AltDefect.CharTwo.even_reflected_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AltDefect.CharTwo.odd_reflected_jordan' depends on axioms: [propext, Classical.choice, Quot.sound]
+build AltIntegralAlgebra
+build AltIntegralLiteral
+build AltIntegralNormal
+'AltDefect.Integral.odd_integral_up_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+build AltIntegralKernelStep
+'AltDefect.Integral.KF_KG' depends on axioms: [propext]
+build AltBallot
+'AltDefect.Integral.Ballot.paths_one' depends on axioms: [propext, Quot.sound]
+build AltIntegralRationalRank
+'AltDefect.Integral.RationalRank.unpack_pack' depends on axioms: [propext, Quot.sound]
+'AltDefect.Integral.RationalRank.pack_unpack' depends on axioms: [propext]
+build AltIntegralRankCertificate
+'AltDefect.Integral.RationalRank.odd_literal_rational_kernel_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+build AltRationalCoordinates
+'AltDefect.Integral.RationalRank.rational_coordinate_add' depends on axioms: [propext]
+'AltDefect.Integral.RationalRank.rational_coordinate_scale' depends on axioms: [propext]
+'AltDefect.Integral.RationalRank.odd_literal_rational_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AltDefect.Integral.RationalRank.odd_literal_rational_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AltDefect.Integral.RationalRank.rational_coordinate_add' depends on axioms: [propext]
+'AltDefect.Integral.RationalRank.rational_coordinate_scale' depends on axioms: [propext]

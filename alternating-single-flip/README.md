@@ -113,7 +113,7 @@ frequencies of all binary Ulam words. No multi-flip or full-language limiting re
 ## Verified extensions
 
 - [Exact fixed-column period and count](COLUMNS.md). For fixed left length `a`, with bit length `d` and population count `h`, the least positive eventual period in the right length is `3*2^d`, and exactly `2*2^(d-h)` entries in its first period are true.
-- [Alternating-flip integer Hankel matrix](MATRIX-LEAN.md). At even bit width `k`, its `2^k` by `2^k` integer action is bijective; at odd width it has an explicit nonzero integer kernel. Exact odd ranks are not claimed as Lean-verified here.
+- [Alternating-flip integer Hankel matrix](MATRIX-LEAN.md). At even bit width `k`, its `2^k` by `2^k` integer action is bijective; at odd width it has an explicit nonzero integer kernel. The characteristic-two extension below proves the odd kernel exactly.
 
 Rebuild all eight source modules from scratch:
 
@@ -123,3 +123,18 @@ LEAN_BIN=/absolute/path/to/lean bash replay-matrix.sh
 ```
 
 `CLEAN-MATRIX.log` and `independent-matrix-replay.log` record separate clean replays. Each main theorem uses only the three standard Lean axioms. Both extensions are AI-generated and independently checked.
+
+
+## Characteristic-two extensions
+
+- [Exact odd-width F₂ kernel](CHAR2.md): the original matrix at odd bit width `k` has an explicit linear kernel parametrization by `2^(k-1)` arbitrary binary coordinates; formal kernel cardinality is `2^(2^(k-1))`. Rank–nullity gives rank `2^(k-1)` over F₂.
+- [Jordan form after row reversal](CHAR2-JORDAN.md): writing `N=JM` for the matrix obtained by reversing rows, for `k>=1` the Lean proof gives an explicit linear similarity to a direct sum of `2^(k-1)` two-dimensional Jordan blocks, with eigenvalue 0 when `k` is odd and 1 when `k` is even. At `k=0`, the matrix is the identity. Row reversal is not similarity: no Jordan claim is made for the unreversed matrix M.
+
+These are AI-generated formalizations, independently rebuilt from 12 source modules, no cached project oleans, Lean 4.19.0 official release.
+
+```sh
+sha256sum -c SHA256SUMS-CHAR2-JORDAN
+LEAN_BIN=/absolute/path/to/lean bash replay-char2-jordan.sh
+```
+
+Author and independent replay logs are included. All named main results depend only on the three standard Lean axioms. No assertion of novelty, full-language modular equidistribution, rational rank or odd-characteristic rank is made in this extension.

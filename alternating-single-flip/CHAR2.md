@@ -1,0 +1,16 @@
+# Exact F₂-kernel of the odd alternating one-defect Ulam Hankel blocks
+
+For natural d set k=2d+1, D=2^k. Row a and column b of the D-by-D binary matrix are the literal recursive Ulam membership of the alternating word of length a+b+1 with its middle at zero-based a flipped from 0 to 1. Entries are 0/1, action over F₂ means parity of the selected coordinates. Then the kernel is explicitly F₂-linearly parametrized by D/2 binary coordinates, has exactly 2^(D/2) elements, and hence the rank over F₂ is D/2. This includes k=1. This is a result about a specific subfamily/block, not global residue equidistribution.
+
+**Observable matrix → algebra.** Let A=F₂[X_0,…,X_(k−1)]/(X_j² for all j), represented by its subset-indexed coefficient vectors. Reverse the row by i=D−1−a. A column b has a nonzero entry exactly when b is a submask of i and (D−(i−b)) mod 3 is not 2. For submasks, i−b is the mask of the set difference, with disjoint multiplication. Therefore the reversed row dot product is exactly the i-th coefficient of multiplication by H, whose coefficient at mask t is h(t)=1{(D−t) mod 3 ≠ 2}. The Lean theorem matrix_layer proves this for every *actual* row from the recursive word definition, not only for a pattern matrix.
+
+**Kernel as a graph.** Split low bit: A=B⊕X_0 B, and H=u+X_0 v. The constant coefficients of u,v are h(0)=0 and h(1)=1 because D≡2 mod 3. Every element w in B squares to its constant (nonconstant monomials square to zero, cross terms cancel). Thus u²=0 and v²=1. An input x+X_0 y is killed exactly when ux=0 and vx+uy=0; equivalently x=vuy (the first equation then follows). Projection to y and y↦(vuy,y) are inverse linear maps; coordinate halves here mean even and odd indices, not consecutive index halves. Each y has D/2 independently arbitrary binary coordinates.
+
+**Statements in official Lean 4.19.0 (core and Std only).**
+
+* AltCharTwo.lean: square, mul_add, kernel_graph, for all recursive coefficient arrays.
+* AltCharTwoKernel.lean: mul_dot (disjoint-convolution coefficients are actual XOR dot products), rwgt_entry/matrix_layer (literal word bridge), odd_literal_kernel_graph (all actual rows vanish iff x=vuy).
+* AltCharTwoCount.lean: kernelMap_add proves additivity; odd_kernel_exact_size gives explicit inverse functions between the subtype of vectors vanishing on all original rows and Fin (2^(2^(2*d))). This formalizes exact kernel cardinality, not merely existence of a nonzero vector. The standard rank–nullity deduction is mathematical; the Lean source does not invoke a mathlib matrix-rank API or claim a matrix-rank declaration for other fields.
+* None of these theorems concerns ranks over ℚ, odd primes, or the integer cokernel; those are separate claims.
+
+**Reproduce.** In a directory with the eight sources used by replay-matrix.sh plus the three above, run LEAN_BIN=/absolute/path/to/lean bash replay-char2.sh. It rebuilds all eleven project modules serially in a fresh directory, uses no downloaded dependency or project olean, and treats warnings as errors. The scripted #print axioms results are in CLEAN-CHAR2.log. Sources are in SHA256SUMS-CHAR2. This is research evidence; absence of previously identified duplicate publications is not a priority claim.

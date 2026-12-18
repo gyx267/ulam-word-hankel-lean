@@ -1,0 +1,15 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PASS Growth
+'UlamStructure.noCarry_pascal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamStructure.criterion_of_pascal' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Digits
+PASS AltComplement
+'AltDefect.noCarry_of_four_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AltDefectCore
+PASS AltWord
+'AltDefect.alternating_single_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS AltEnd
+theorem AltDefect.alternating_single_flip : ∀ (s a b : Nat),
+  UlamGrowth.ulam (AltDefect.word s (a + b + 1) ↑a) =
+    if (a + b + 1) % 3 = 2 then false else UlamStructure.noCarry a b :=
+'AltDefect.alternating_single_flip' depends on axioms: [propext, Classical.choice, Quot.sound]

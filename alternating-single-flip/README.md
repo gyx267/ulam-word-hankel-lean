@@ -108,5 +108,18 @@ was not found. This was not an exhaustive priority search; an identified
 discovery.
 
 This is a special word family, not a result about the relative
-frequencies of all binary Ulam words. No matrix-rank, multi-flip, or
-full-language limiting result is claimed as formalized by this package.
+frequencies of all binary Ulam words. No multi-flip or full-language limiting result is claimed as formalized by this package.
+
+## Verified extensions
+
+- [Exact fixed-column period and count](COLUMNS.md). For fixed left length `a`, with bit length `d` and population count `h`, the least positive eventual period in the right length is `3*2^d`, and exactly `2*2^(d-h)` entries in its first period are true.
+- [Alternating-flip integer Hankel matrix](MATRIX-LEAN.md). At even bit width `k`, its `2^k` by `2^k` integer action is bijective; at odd width it has an explicit nonzero integer kernel. Exact odd ranks are not claimed as Lean-verified here.
+
+Rebuild all eight source modules from scratch:
+
+```sh
+sha256sum -c SHA256SUMS-EXTENSION
+LEAN_BIN=/absolute/path/to/lean bash replay-matrix.sh
+```
+
+`CLEAN-MATRIX.log` and `independent-matrix-replay.log` record separate clean replays. Each main theorem uses only the three standard Lean axioms. Both extensions are AI-generated and independently checked.

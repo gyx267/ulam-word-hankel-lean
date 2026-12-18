@@ -1,0 +1,115 @@
+independent build started Fri Dec 18 04:06:57 UTC 2026
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Clean output: /workspace/shared/ulam62u-density/markov-audit/clean.MH23k63R/olean
+CHECK MKBase.lean
+CHECK MKSlice0.lean
+CHECK MKSlice1.lean
+CHECK MKSlice2.lean
+CHECK MKSlice3.lean
+CHECK MKSlice4.lean
+CHECK MKSlice5.lean
+CHECK MKSlice6.lean
+CHECK MKSlice7.lean
+CHECK MKSlice8.lean
+CHECK MKSlice9.lean
+CHECK MKSlice10.lean
+CHECK MKSlice11.lean
+CHECK MKSlice12.lean
+CHECK MKSlice13.lean
+CHECK MKSlice14.lean
+CHECK MKSlice15.lean
+CHECK MKSlice16.lean
+CHECK MKSlice17.lean
+CHECK MKSlice18.lean
+CHECK MKSlice19.lean
+CHECK MKSlice20.lean
+CHECK MKSlice21.lean
+CHECK MKSlice22.lean
+CHECK MKSlice23.lean
+CHECK MKSlice24.lean
+CHECK MKSlice25.lean
+CHECK MKSlice26.lean
+CHECK MKSlice27.lean
+CHECK MKSlice28.lean
+CHECK MKSlice29.lean
+CHECK MKSlice30.lean
+CHECK MKSlice31.lean
+CHECK MKSlice32.lean
+CHECK MKSlice33.lean
+CHECK MKSlice34.lean
+CHECK MKSlice35.lean
+CHECK MKSlice36.lean
+CHECK MKSlice37.lean
+CHECK MKSlice38.lean
+CHECK MKSlice39.lean
+CHECK MKSlice40.lean
+CHECK MKSlice41.lean
+CHECK MKSlice42.lean
+CHECK MKSlice43.lean
+CHECK MKSlice44.lean
+CHECK MKSlice45.lean
+CHECK MKSlice46.lean
+CHECK MKSlice47.lean
+CHECK MKSlice48.lean
+CHECK MKSlice49.lean
+CHECK MKSlice50.lean
+CHECK MKSlice51.lean
+CHECK MKSlice52.lean
+CHECK MKSlice53.lean
+CHECK MKSlice54.lean
+CHECK MKSlice55.lean
+CHECK MKSlice56.lean
+CHECK MKSlice57.lean
+CHECK MKSlice58.lean
+CHECK MKSlice59.lean
+CHECK MKSlice60.lean
+CHECK MKSlice61.lean
+CHECK MKSlice62.lean
+CHECK MKSlice63.lean
+CHECK MKSlice64.lean
+CHECK MKSlice65.lean
+CHECK MKMain.lean
+'UlamMarkov64.fixed_first_arithmetic' does not depend on any axioms
+'UlamMarkov64.no_tail' does not depend on any axioms
+'UlamMarkov64.extremal_arithmetic' does not depend on any axioms
+CHECK MKWords.lean
+'UlamMarkov64.packed_literal_words' depends on axioms: [propext, Quot.sound]
+'UlamMarkov64.literal_residue' depends on axioms: [propext, Quot.sound]
+'UlamMarkov64.literal_words_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK MKDigits.lean
+'UlamMarkov64.label_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamMarkov64.index_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamMarkov64.actual_64_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK SymmetricDirectionalFlux.lean
+'UlamDirectionalFlux.symmetric_directional_flux' depends on axioms: [propext, Quot.sound]
+CHECK PublishedGrowthCertificates.lean
+'UlamDirectionalFlux.published64' does not depend on any axioms
+'UlamDirectionalFlux.published96' does not depend on any axioms
+CHECK MKLiteralBound.lean
+'UlamMarkov64.bound_for_actual_first_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamMarkov64.actual_extremal_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+CHECK MKAllTypes.lean
+'UlamMarkov64.all_literal_types_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UlamMarkov64.literal_residue_both' depends on axioms: [propext, Quot.sound]
+CHECK MKCensus.lean
+'UlamMarkov64.all_literal_64_census_and_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+length=64; type count 4034 ambient total 18446744073709551616 frozen mass 2052
+exact maximum non-frozen squared characteristic modulus 7/16 witness ((0, 1, 3, 3), (0, 90, 30))
+1 2 2 0
+2 4 4 2
+3 8 8 4
+4 14 14 8
+5 22 24 8
+6 32 40 8
+7 44 64 12
+8 58 102 20
+9 74 158 16
+10 92 242 8
+11 112 364 12
+12 134 544 20
+13 158 798 20
+14 184 1164 20
+literal-comb classification, exact census and both conditional contractions verified through 14
+inactive type count verified 4..14; linear-layout entropy comparison certified by exact integer arithmetic
+PASS: clean kernel replay and independent integer checks.
+75 Lean sources; 75 rebuilt independent oleans; end Fri Dec 18 04:08:24 UTC 2026

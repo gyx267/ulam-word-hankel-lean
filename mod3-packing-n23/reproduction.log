@@ -1,0 +1,23 @@
+edges 8096892 eligible rare 459464
+baseline 386493 triples, 1159479 words
+depth 1 gain 51307 triples 437800 words 1313400 remaining 21664
+depth 1 gain 234 triples 438034 words 1314102 remaining 21430
+depth 2 gain 12169 triples 450203 words 1350609 remaining 9261
+depth 2 gain 109 triples 450312 words 1350936 remaining 9152
+depth 3 gain 3583 triples 453895 words 1361685 remaining 5569
+depth 4 gain 1006 triples 454901 words 1364703 remaining 4563
+depth 6 gain 347 triples 455248 words 1365744 remaining 4216
+depth 8 gain 41 triples 455289 words 1365867 remaining 4175
+depth 12 gain 2 triples 455291 words 1365873 remaining 4173
+depth 16 gain 0 triples 455291 words 1365873 remaining 4173
+tree 3 gain 785 triples 456076 words 1368228 remaining 3388
+tree 4 gain 1086 triples 457162 words 1371486 remaining 2302
+tree 5 gain 786 triples 457948 words 1373844 remaining 1516
+tree 7 gain 592 triples 458540 words 1375620 remaining 924
+tree 9 gain 134 triples 458674 words 1376022 remaining 790
+tree 13 gain 22 triples 458696 words 1376088 remaining 768
+tree 19 gain 4 triples 458700 words 1376100 remaining 764
+tree 31 gain 3 triples 458703 words 1376109 remaining 761
+tree 63 gain 5 triples 458708 words 1376124 remaining 756
+roots with 1 to 12 options 176420
+obstruction roots 2220

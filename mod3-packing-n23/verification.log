@@ -1,0 +1,25 @@
+U23 1717748 residues 626660 626660 464428
+matching 458708 triples, 1376124 words
+candidates 8096892 eligible 606978 606978 459464
+four-root obstruction 5954105 1612337 1219124 1219121
+four-root obstruction 5123501 4598924 1453220 4598948
+four-root obstruction 2434502 6776270 7169483 7169486
+four-root obstruction 3265106 3789683 6935387 3789659
+roots 2220 incident triples 7012 components 864 largest 11 maximum on subset 1464 deficit 756
+roots_per_component missed_per_component multiplicity
+2 0 88
+2 1 492
+3 0 36
+3 1 132
+3 2 4
+4 0 24
+4 1 36
+4 2 12
+4 3 4
+5 1 12
+6 1 8
+6 3 4
+8 2 8
+11 1 4
+capacity bound 1728 forced roots, 976 partners, plus 4 four-root obstructions
+PASS optimum 458708 triples, 1376124 words
